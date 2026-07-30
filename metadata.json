@@ -1,0 +1,6 @@
+{
+  "name": "Bytespark Sensor",
+  "description": "Media and information literacy verification tool empowering users to check if news, images, and videos are real, fake, or AI-generated.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
