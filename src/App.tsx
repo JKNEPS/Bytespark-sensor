@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Language, SampleClaim } from './types';
 import { Header } from './components/Header';
 import { Footer } from './components/Footer';
+import { ChatbotWidget } from './components/ChatbotWidget';
 import { HomePage } from './pages/HomePage';
 import { VerifyPage } from './pages/VerifyPage';
 import { HowItWorksPage } from './pages/HowItWorksPage';
@@ -103,6 +104,9 @@ export default function App() {
         onNavigate={handleNavigate}
         selectedLang={selectedLang}
       />
+
+      {/* AI Fact Assistant Chatbot */}
+      <ChatbotWidget selectedLang={selectedLang} />
 
     </div>
   );

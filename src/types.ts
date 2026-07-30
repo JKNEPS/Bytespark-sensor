@@ -131,6 +131,16 @@ export interface LanguageConfig {
   };
 }
 
+export interface ChatMessage {
+  id: string;
+  sender: 'user' | 'bot';
+  text: string;
+  timestamp: string;
+  imageDataUrl?: string;
+  sources?: { title: string; url: string }[];
+  isSearchingWeb?: boolean;
+}
+
 export interface SampleClaim {
   id: string;
   title: string;
